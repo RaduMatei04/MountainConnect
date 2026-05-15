@@ -1,0 +1,16 @@
+[
+    {
+        "id": "69f87d9fe3e02",
+        "guide_id": "69f87cd81ff30",
+        "title": "Traseu bucegi",
+        "description": "Traseu montan de test.",
+        "start_date": "2026-10-12",
+        "end_date": "2026-10-15",
+        "meeting_place": "Busteni",
+        "final_location": "Varful Omu",
+        "difficulty": "T3 - mediu",
+        "duration": "6 ore",
+        "equipment": "bocanci, ap\u0103, geac\u0103",
+        "max_participants": 3
+    }
+]

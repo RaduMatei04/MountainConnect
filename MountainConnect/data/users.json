@@ -1,0 +1,22 @@
+[
+    {
+        "id": "69f87cd81ff30",
+        "name": "Ghid Test",
+        "email": "ghidtest@gmail.com",
+        "password": "$2y$10$OEdRi8Y2QpE0h8Xbfux\/FO9lr778eyFJ.C5HIim6kGcSWPBkA\/pWK",
+        "role": "Ghid",
+        "city": "Brasov",
+        "experience": "Avansat",
+        "description": "ghid cu multa experienta"
+    },
+    {
+        "id": "69f87de16c90c",
+        "name": "Participant Test",
+        "email": "participant@test.com",
+        "password": "$2y$10$8llaF9wl2j0GGVxilpxXTey7\/bTyOk5Qsj\/mAzRCgQW7k6CxP1VqG",
+        "role": "Participant",
+        "city": "Bucuresti",
+        "experience": "Mediu",
+        "description": "\u00cemi plac traseele montane."
+    }
+]
